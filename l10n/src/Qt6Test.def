@@ -1,0 +1,6 @@
+LIBRARY Qt6Test
+EXPORTS
+    ?defaultMouseDelay@QTest@@YAHXZ = Qt6Test_orig.?defaultMouseDelay@QTest@@YAHXZ
+    ?qWait@QTest@@YAXH@Z = Qt6Test_orig.?qWait@QTest@@YAXH@Z
+    ?qtestMouseButtons@QTestPrivate@@3V?$QFlags@W4MouseButton@Qt@@@@A = Qt6Test_orig.?qtestMouseButtons@QTestPrivate@@3V?$QFlags@W4MouseButton@Qt@@@@A DATA
+    ?lastMouseTimestamp@QTest@@3HA = Qt6Test_orig.?lastMouseTimestamp@QTest@@3HA DATA
